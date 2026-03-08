@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+tensorflow
+pillow
+numpy
+pandas
+scikit-learn
+python-multipart
+googletrans==4.0.0-rc.1
+openpyxl
+legacy-cgi
+google-generativeai
